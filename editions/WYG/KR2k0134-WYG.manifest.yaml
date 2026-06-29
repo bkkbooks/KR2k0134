@@ -1,0 +1,80 @@
+canonical_identifier: bkk:krp/KR2k0134/WYG/v1
+canonical_location: https://kanripo.org/bkk/KR2k0134/WYG/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 河朔訪古記
+  date: '2015-08-24 22:46:56.206210'
+  source:
+    repository: kanripo
+    path: KR2k0134
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR2k0134_000-WYG.yaml, hash: 'sha256:bc34dd04c573f0a4237b6f1f1cb279079e633f20aad1f100ffd1e45f07b87cc5'}
+  - {seq: 1, filename: KR2k0134_001-WYG.yaml, hash: 'sha256:fcc8f56bb8f792cc54f578ba13d93fbd28d077072248bf46b37c6dd9a60a58a3'}
+  - {seq: 2, filename: KR2k0134_002-WYG.yaml, hash: 'sha256:b43ffd036ea78fb993d3ce4ce1bdaec0e459eabd64c6d7d2872242f774030a2c'}
+  - {seq: 3, filename: KR2k0134_003-WYG.yaml, hash: 'sha256:94382d1f6258da8f1d36936bfec174db67964c6bcff686c05c9baba92d2f5b88'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR2k0134_000-WYG.markers.yaml, hash: 'sha256:ee282dc3c38c07768a3dc1e3c6b112700567c6ad6ef2f7305bacb9a9771cb76b'}
+  - {seq: 1, role: markers, filename: assets/KR2k0134_001-WYG.markers.yaml, hash: 'sha256:4633afad41c9bd2f8f1ae13c543aeb784dbe2232d242ac409f87b185c3ffe5da'}
+  - {seq: 2, role: markers, filename: assets/KR2k0134_002-WYG.markers.yaml, hash: 'sha256:a9e054dbca62c72b083f268eff7f6934a202d143253240f22f9747f10d9cc408'}
+  - {seq: 3, role: markers, filename: assets/KR2k0134_003-WYG.markers.yaml, hash: 'sha256:0210ae5b8979c513e2b94c16e3bb2fe3a610c69ca9130546b3b642dad3550bcd'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR2k0134_WYG_000-1a
+    span:
+    - body
+    - 0
+    - 510
+  label: 提要
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR2k0134_WYG_000-4a
+    span:
+    - body
+    - 510
+    - 963
+  label: 序
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR2k0134_WYG_001-1a
+    span:
+    - body
+    - 0
+    - 9022
+  label: 卷上
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR2k0134_WYG_002-1a
+    span:
+    - body
+    - 0
+    - 11461
+  label: 卷中
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR2k0134_WYG_003-1a
+    span:
+    - body
+    - 0
+    - 4641
+  label: 卷下
+  type: section
+  level: 1
+hash: sha256:b226cc4c3b7f39217dd2aeb5aac5466e19c78cb20b4283fc3b6315320ae7af71
